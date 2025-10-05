@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      @font-face {
+        font-family: "MyLocalFont";
+        src: url("assets/FB.ttf");
+      }
+    </style>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, minimum-scale=1, user-scalable=no"
+    />
+
+    <link
+      rel="preload"
+      type="font/otf"
+      as="font"
+      href="assets/fonts/font.otf"
+      crossorigin="font"
+    />
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.js"></script> -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+    <script src="lib/phaser.min.js"></script>
+
+    <title>Spin and Win</title>
+
+    <style>
+      @font-face {
+        font-family: RakeslyRG;
+        src: url(assets/fonts/font.otf);
+      }
+
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+
+      ::-webkit-scrollbar-track {
+        display: none;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: #4e316e;
+        border-radius: 10px;
+      }
+
+      * {
+        font-family: RakeslyRG;
+        user-select: none;
+      }
+
+      html {
+        -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        background: #000000;
+        overflow: hidden;
+        background-image: "/assets/";
+      }
+
+      #loader {
+        display: flex;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+        background: none;
+        transform: translate(-50%, -50%);
+      }
+      #loadingImage {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 300px;
+        animation: blink 2s infinite ease-in-out;
+      }
+
+      @keyframes blink {
+        0%,
+        100% {
+          opacity: 0.3;
+        }
+        50% {
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="loader">
+      <img
+        id="loadingImage"
+        src="/assets/loader.png"
+        alt="Loading"
+        id="loadingImage"
+      />
+    </div>
+
+    <div id="game"></div>
+
+    <script src="main.js"></script>
+  </body>
+</html>

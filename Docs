@@ -1,0 +1,27 @@
+run the game with command:
+npm install
+npm start
+
+Game Link Generator Password : aDLe@/56js
+I have created a gameLinkGenerator.hrml file to create game link with sha-256 to secure the points from URL. You can generate the game link like : http://localhost:3002/?name=Md%20Mahabub&points=5646&hash=4d55beb0e0c9bac77972a2973d0eca1d224a6f1e574d1a8a469fd73abd0b028e
+
+const webhookUrl =
+"https://services.leadconnectorhq.com/hooks/xzNBCtNSdHjwZZOqHgQW/webhook-trigger/847b024c-5390-4c00-9d9e-f69eb992228d";
+
+You can set in main.js to change in slices.
+let sliceNumber = 20; // slice number of the wheel
+let spinDuration = 8; // spin duration
+let perSpinCost = 50; // Per spin cost
+let pointThresholds = 3000; //highest threshold
+let bgShadowColor = "0x0000ff"; //You can change bg theam color to any. Here like bgShadowColor is blue. use color code like "0x0000ff";
+
+let wheelPrizes = [
+{ name: "iPhone 15", probability: 1, value: 1, color: 0x990000 },
+{ name: "Paper Cups", probability: 5, value: 50, color: 0x0f9000 },
+{ name: "Slippers", probability: 10, value: 10, color: 0x009900 },
+{ name: "Paper Cups White", probability: 5, value: 50, color: 0x377522 },
+];
+You can add prize here with its name, probability, value like 10 slippers, and wheel slice color.
+!!! make sure the image of prize keep on the spin folder and rename it same as paize name you putted on the wheelPizes.
+
+let NiceTryColors = "any"; //"dark" or "light" or "any" You can set type of color of nice try slices.
